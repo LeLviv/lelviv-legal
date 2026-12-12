@@ -82,20 +82,22 @@
     </ul>
 
     <h2>1. Information We Collect</h2>
-    <p>Registration is not mandatory, though some features require an account. The Application collects and processes
-        the following data:</p>
+    <p>Account registration is required to use the Application. Without creating an account, you will not be able to
+        access the Application's features. The Application collects and processes the following data:</p>
     <ul>
-        <li><strong>Account data:</strong> username, email address, and password when you register.</li>
-        <li><strong>Profile photo (avatar):</strong> an image you voluntarily select from your device's photo library
-            when uploading or updating an avatar.</li>
-        <li><strong>AI chatbot queries:</strong> text messages you send to the in-app AI assistant (processed via Google
-            Gemini API to generate responses; please avoid sharing sensitive personal data in chat).</li>
+        <li><strong>Account data:</strong> username, email address, and password when you register. Your password is
+            used for authentication and stored in protected form using cryptographic hashing (never in plain text).</li>
+        <li><strong>Profile photo (avatar):</strong> an image you select from your device's photo library for your
+            avatar (optional).</li>
+        <li><strong>AI chatbot queries:</strong> text messages you send to the in-app AI assistant. Only the query text
+            is transmitted to Google Gemini API to generate responses (without your account identifier), subject to the
+            Google Gemini API terms. Please avoid sharing sensitive personal data in chat.</li>
         <li><strong>Push notification data:</strong> device push tokens and topic subscriptions via Firebase Cloud
             Messaging (e.g., for air raid alerts).</li>
-        <li><strong>Automatically collected technical data:</strong> device type, OS version, IP address, unique device
-            identifiers, and basic app usage diagnostics.</li>
-        <li><strong>Local storage:</strong> the Application does not use web cookies or advertising tracking pixels; it
-            uses local device storage solely for authentication tokens and app preferences.</li>
+        <li><strong>Technical data:</strong> standard server request logs (such as IP address, request timestamp, OS/app
+            headers, and technical error diagnostics) needed for security and reliability.</li>
+        <li><strong>Local storage:</strong> local device storage is used solely for authentication tokens and app
+            preferences.</li>
     </ul>
     <p>The Application <strong>does not</strong> collect precise real-time location data and <strong>does not</strong>
         perform automated decision-making or profiling with legal or similarly significant effects.</p>
@@ -131,9 +133,12 @@
 
     <h2>4. Data Retention, Opt-Out, and Deletion</h2>
     <ul>
-        <li><strong>User-provided data:</strong> retained for the duration of your use of the Application plus up to 12
-            months, unless required longer by law;</li>
-        <li><strong>Automatically collected data:</strong> retained for up to 24 months;</li>
+        <li><strong>Account and profile data:</strong> retained while your account remains active or until you request
+            deletion, unless longer retention is required by law;</li>
+        <li><strong>Push notification tokens:</strong> retained while push notifications are enabled on your device;
+        </li>
+        <li><strong>Technical server logs:</strong> retained only for the period necessary to ensure security, prevent
+            abuse, and diagnose technical errors;</li>
         <li><strong>Aggregated and anonymized data:</strong> retained indefinitely as it no longer identifies you.</li>
     </ul>
     <p>You can stop further data collection from your device by uninstalling the Application. To delete your account or
@@ -144,15 +149,15 @@
     <h2>5. Security and Data Breach Notification</h2>
     <p>We implement technical, electronic, and procedural safeguards to protect your data, including encrypting data in
         transit using <strong>HTTPS (TLS)</strong>. However, no system is 100% secure.</p>
-    <p>In the event of a personal data breach posing a risk to your rights and freedoms, we will notify the relevant
-        supervisory authority within 72 hours and, where the risk is high, notify affected users without undue delay.
-    </p>
+    <p>Where the GDPR applies, in the event of a personal data breach that is likely to result in a risk to your rights
+        and freedoms, we will notify the relevant supervisory authority without undue delay and, where feasible, not
+        later than 72 hours after becoming aware of it. Where the breach is likely to result in a high risk to your
+        rights and freedoms, we will also notify affected users without undue delay.</p>
 
     <h2>6. Children's Privacy</h2>
-    <p>The Application is not intended for children under 16 years of age (or a higher age of digital consent under
-        applicable law). We do not knowingly collect personal data from children. If a parent or guardian believes a
-        child has provided personal data, please contact <a href="mailto:lelviv.app@gmail.com">lelviv.app@gmail.com</a>
-        for immediate deletion.</p>
+    <p>The Application is not intended for children under 16 years of age. We do not knowingly collect personal data
+        from children. If a parent or guardian believes a child has provided personal data, please contact <a
+            href="mailto:lelviv.app@gmail.com">lelviv.app@gmail.com</a> for immediate deletion.</p>
 
     <h2>7. Your Rights under Ukrainian Law</h2>
     <p>Under Article 8 of the Law of Ukraine "On Personal Data Protection" of June 1, 2010 No. 2297-VI (Закон України
